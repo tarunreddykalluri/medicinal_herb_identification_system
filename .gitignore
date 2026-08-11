@@ -1,0 +1,7 @@
+Models/
+Segmented Medicinal Leaf Images/
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
